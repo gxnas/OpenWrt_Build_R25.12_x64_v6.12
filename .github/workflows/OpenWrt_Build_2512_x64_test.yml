@@ -10,7 +10,7 @@ permissions:
 
 env:
   REPO_URL: https://github.com/openwrt/openwrt
-  REPO_BRANCH: openwrt-25.12
+  REPO_BRANCH: v25.12.7
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: config/2512_x64_test.config
   DIY_P1_SH: diy_script/2512_x64_test_diy-part1.sh
