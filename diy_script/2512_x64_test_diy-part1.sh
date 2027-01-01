@@ -108,7 +108,10 @@ git clone --depth=1 https://github.com/jerrykuku/luci-theme-argon.git package/lu
 git clone --depth=1 https://github.com/jerrykuku/luci-app-argon-config.git package/luci-app-argon-config
 
 # Liquid 主题
-git clone https://github.com/xylz0928/luci-theme-liquid.git package/luci-theme-liquid
+git clone --depth=1 https://github.com/xylz0928/luci-theme-liquid.git package/luci-theme-liquid
+
+# Lxinwrt 主题
+git clone -b dist https://github.com/52Lxcloud/luci-theme-lxinwrt.git package/luci-theme-lxinwrt
 
 # Lucky 插件
 rm -rf package/lucky
